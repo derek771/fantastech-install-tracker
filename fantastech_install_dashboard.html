@@ -216,9 +216,9 @@
 
 <div class="filter-hint">Filter by status — click a card</div>
 <div class="summary-bar">
-  <div class="summary-card all" data-filter="all"><div class="num">42</div><div class="label">All Installs</div></div>
+  <div class="summary-card all" data-filter="all"><div class="num">43</div><div class="label">All Installs</div></div>
   <div class="summary-card open active" data-filter="open"><div class="num">31</div><div class="label">Not Done</div></div>
-  <div class="summary-card scheduled" data-filter="scheduled"><div class="num">42</div><div class="label">Scheduled</div></div>
+  <div class="summary-card scheduled" data-filter="scheduled"><div class="num">43</div><div class="label">Scheduled</div></div>
   <div class="summary-card materials-ready" data-filter="materials-ready"><div class="num">0</div><div class="label">Materials Ready</div></div>
   <div class="summary-card in-progress" data-filter="in-progress"><div class="num">0</div><div class="label">In Progress</div></div>
   <div class="summary-card punch-list" data-filter="punch-list"><div class="num">0</div><div class="label">Punch List</div></div>
@@ -2389,6 +2389,57 @@
     <div class="activity-log">
       <ul class="tl-list">
         <li><span class="tl-date">Dec 11</span>Job added. Derek: put Josh Miller on to run generator wire and power for lights in barn. Day not set. Address to confirm.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- INST-2026-050 · Myron Lambright -->
+  <div class="order-card scheduled" data-inst-id="INST-2026-050" data-status="scheduled">
+    <div class="card-top">
+      <div class="card-top-left">
+        <div class="order-num">INST-2026-050 · SQ-005394</div>
+        <div class="order-name">Myron Lambright</div>
+      </div>
+      <div class="badges">
+        <span class="badge badge-scheduled">📅 Scheduled</span>
+        <button type="button" class="archive-btn" data-id="INST-2026-050" title="Archive Myron Lambright" aria-label="Archive Myron Lambright">📦 Archive</button>
+        <button type="button" class="restore-btn" data-id="INST-2026-050" title="Restore Myron Lambright" aria-label="Restore Myron Lambright">↩ Restore</button>
+      </div>
+    </div>
+    <div class="schedule-banner tbd">
+      <div>
+        <div class="sched-label">📅 Scheduled</div>
+        <div class="sched-date">TBD</div>
+      </div>
+    </div>
+    <div class="ship-to">
+      <div class="ship-to-block">
+        <div class="ship-to-label">Site</div>
+        <div class="ship-to-name">Myron Lambright</div>
+        <div class="ship-to-address">52764 CR 131<br>Bristol, IN 46507<br>574-350-6855</div>
+      </div>
+      <div class="ship-to-block" style="flex:1;min-width:240px">
+        <div class="ship-to-label">Scope</div>
+        <div class="ship-to-address">Ground mount solar: pound 2 posts, build Sinclair rack, set 12 panels, mount Koor 12K off-grid inverter (with breakers), run about 150 ft of solar wire. He has his own battery.</div>
+      </div>
+    </div>
+    <div class="site-notes">
+      <div class="site-notes-label">📝 Site Notes</div>
+      <ul>
+        <li class="warning"><span class="note-cat">Pending</span>Quote SQ-005394 is out, NOT accepted yet. Do not send a crew or pull parts off this card.</li>
+        <li class="preference"><span class="note-cat">Ask Customer</span>What battery does he have (48 volt? brand, amps), who digs the trench, and how far is the rack from the inverter</li>
+      </ul>
+    </div>
+    <div class="crew-row">
+      <div class="crew-field">
+        <div class="crew-label">Crew</div>
+        <div class="crew-val tbd">TBD</div>
+      </div>
+    </div>
+    <div class="activity-toggle" onclick="this.nextElementSibling.classList.toggle('open'); this.textContent = this.nextElementSibling.classList.contains('open') ? '▲ Hide Activity' : '▼ Activity Log'">▼ Activity Log</div>
+    <div class="activity-log">
+      <ul class="tl-list">
+        <li><span class="tl-date">Dec 11</span>Card added. Quote SQ-005394 built ($10,878.23), not accepted. Date TBD.</li>
       </ul>
     </div>
   </div>
